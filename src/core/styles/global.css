@@ -1,0 +1,23 @@
+/* Browser & rendering behavior */
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Layout baseline */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* Optional: global utility */
+/* *,
+*::before,
+*::after {
+  box-sizing: border-box;
+} */

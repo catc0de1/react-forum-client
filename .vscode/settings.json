@@ -1,0 +1,9 @@
+{
+  "typescript.preferences.autoImportSpecifierExcludeRegexes": [
+    "^@mui/[^/]+$"
+  ],
+
+  "cSpell.words": [
+    "Rehat"
+  ],
+}
